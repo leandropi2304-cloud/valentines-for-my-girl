@@ -1,0 +1,70 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    
+    font-family: 'Arial', sans-serif;
+    flex-direction: column;
+    background-image: url(blue_roses.png);
+    background-size: cover;
+    
+    background-position: center;
+  }
+  
+  .container {
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 2.5em;
+    color: #d32f2f;
+    text-shadow:
+    -2px -2px 0 rgb(255, 255, 255),
+     2px -2px 0 rgb(255, 255, 255),
+    -2px  2px 0 rgb(255, 255, 255),
+     2px  2px 0 rgb(255, 255, 255);
+
+  }
+  
+  .buttons {
+    margin-top: 20px;
+  }
+  
+  .yes-button {
+    font-size: 1.5em;
+    padding: 10px 50px;
+    margin-right: 10px;
+    background-color: #4caf50;
+    color: white;
+    border: solid 2px white;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 20px;
+  }
+  
+  .no-button {
+    font-size: 1.5em;
+    padding: 10px 50px;
+    background-color: #b1443d;
+    color: white;
+    border: solid 2px white;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 20px;
+  }
+  
+  .gif_container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+
+  .yes-button:hover {
+    background-color: #5ad75e;
+  }
+  .no-button:hover {
+    background-color: #ff1100;
+  }

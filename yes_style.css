@@ -1,0 +1,33 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f9e3e3;
+    font-family: 'Arial', sans-serif;
+    background-image: url(blue_roses.png);
+    background-size: cover;
+    
+    background-position: center;
+}
+
+.container {
+    text-align: center;
+}
+
+.header_text {
+    font-size: 3em;
+    color: #d32f2f;
+    text-shadow:
+    -2px -2px 0 rgb(255, 255, 255),
+     2px -2px 0 rgb(255, 255, 255),
+    -2px  2px 0 rgb(255, 255, 255),
+     2px  2px 0 rgb(255, 255, 255);
+}
+
+.gif_container img {
+    width: 100%; 
+    max-width: 500px; 
+    height: auto; 
+}
